@@ -4,7 +4,9 @@
 
 - 🌐 **Flagship Local Utility Hub**: **[AdaLab (adalab.cc)](https://adalab.cc/)** — 30 free in-browser file & privacy utilities where your files never leave your device.
 - 🛡️ **Browser Extension**: **[CloakShot: Auto Blur & Privacy Screenshot](https://adalab.cc/cloakshot/)** ([Official Portal](https://cloakshot.pages.dev/)) — 1-click auto-redact emails, revenue metrics, API keys, and custom client names on live dashboards before screen-sharing or capturing full-page screenshots.
-- 🤖 **Apify Store Actor**: **[B2B Website Email, Contact, Social & Tech Stack Enricher](https://apify.com/savvy_bilberry/apify-b2b-lead-enricher)** — Fast, zero-browser B2B lead enrichment & tech stack intelligence Actor for n8n, Make.com & AI Agents.
+- 🤖 **Apify Store Actors** *(Pure HTTP · 256MB · Built for n8n, Make & AI Agents — [Get $5/mo free Apify credit](https://www.apify.com?fpr=ap1d0g))*:
+  - **[B2B Website Email, Contact & Tech Stack Scraper](https://apify.com/savvy_bilberry/apify-b2b-lead-enricher?fpr=ap1d0g)** — Zero-browser B2B lead enrichment, Cloudflare email de-obfuscation, 36+ SaaS tech fingerprints & AI Markdown briefs.
+  - **[Shopify Store Product, Pricing & App Stack Scraper](https://apify.com/savvy_bilberry/apify-shopify-store-scraper?fpr=ap1d0g)** — Full Shopify product catalog, discounts, stock status, SKUs, theme & 35+ installed Shopify apps detection.
 - 📺 **YouTube**: **[@RexChou2012](https://www.youtube.com/@RexChou2012)** — Practical engineering tutorials, AI tooling & system security guides.
 
 ---
